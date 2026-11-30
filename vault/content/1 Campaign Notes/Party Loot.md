@@ -28,3 +28,14 @@
 28. buckler
 29. studded leather armour
 30. short sword
+    \-------------- November 29 -------------------
+31. 2x masterwork daggers
+32. 200 silver pieces
+33. 2x magical chainmail +1
+34. agical battleaxe. (+1)
+35. magical warhammer. (+1)
+36. amulet (blessed by his deity, he can cast bless from it, but sworn to his own deity)
+37. magical cloak (??)
+38. magical ring (ring of protection - worn by Sir Aldric)
+39. mace (+1)
+40.
