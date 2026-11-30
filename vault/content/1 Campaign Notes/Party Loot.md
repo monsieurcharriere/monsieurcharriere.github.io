@@ -38,4 +38,7 @@
 37. magical cloak (??)
 38. magical ring (ring of protection - worn by Sir Aldric)
 39. mace (+1)
-40.
+40. +1 splint mail x2
+41. +1 flail
+42. +1 battle axe
+43. 2x silver holy symbols of [[Xhitigal, evil cruel wicked red dragon]]
