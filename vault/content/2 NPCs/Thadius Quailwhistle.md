@@ -19,3 +19,5 @@ His magical staff [[The Starbreaker]] has gone missing. It has silver and mithri
 
 > [!cite] Thadius Quailwhistle
 > Great magic may shake the heavens, but it is _wisdom_ that determines where the pieces fall.
+
+The [[Ebonstar Palace]] keeps shrinking, ostensibly because of the distance between either  [[The Starbreaker]] or [[Thadius Quailwhistle]] and the palace itself.
