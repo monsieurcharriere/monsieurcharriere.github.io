@@ -9,7 +9,7 @@
 9. banner: order of the pheonix (100 GP)
 10. Magical +1 Sai x2
 11. Potion of Cats Grace
-12. Potion of Lesser Restoration
+12. \~~Potion of Lesser Restoration~~
 13. Statue (500 GP)
 14. 15 shuriken (cold iron)
 15. 2x acid flask
@@ -28,7 +28,7 @@
 28. buckler
 29. studded leather armour
 30. short sword
-    \-------------- November 29 -------------------
+    \-------------- [[2026-11-29|November 29]]-------------------
 31. 2x masterwork daggers
 32. 200 silver pieces
 33. 2x magical chainmail +1
@@ -42,5 +42,11 @@
 41. +1 flail
 42. +1 battle axe
 43. 2x silver holy symbols of [[Xhitigal, evil cruel wicked red dragon]]
-    \---------------December 5--------------------
-44.
+    \---------------[[2026-12-05|December 5]]--------------------
+44. 3 vials green blood oil (monstrous spider venom)
+45. scroll of cause fear
+46. scroll of jump
+47. scroll of cure moderate wounds
+48. piece of paper
+49. Cloak of resistance (on our Drow friend [[Tyvim Sorethin]])
+50.
