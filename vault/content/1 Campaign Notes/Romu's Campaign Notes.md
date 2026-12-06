@@ -20,7 +20,7 @@ Under the mountains in search of the [[The Starbreaker]] under [[Ebonstar Palace
 - [[Previous sessions]]
 - Session 5 [[2026-11-11]]
 - Session 6 [[2026-11-29]]
--
+- Session 7 [[2026-12-05]]
 
 ### Party Loot
 
