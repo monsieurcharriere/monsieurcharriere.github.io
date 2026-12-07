@@ -29,5 +29,5 @@ Under the mountains in search of the [[The Starbreaker]] under [[Ebonstar Palace
 
 ### List of NPCs
 
-> [!info]+
-> ![[NPC table.base]]
+> [!info]
+> [[NPC table.base|NPC Database]]
